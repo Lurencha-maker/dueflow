@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dueflow | 用户支持</title>
+    <meta name="description" content="Dueflow 用户支持页面，包含提醒、截图导入、账单记录和反馈邮件建议。">
+    <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+    <main class="site-shell">
+        <div class="topbar">
+            <div class="topbar-group">
+                <a class="brand-mark" href="index.html"><span class="brand-dot"></span><span>Dueflow 文档中心</span></a>
+                <nav class="page-nav" aria-label="页面导航">
+                    <a class="nav-link" href="index.html">首页</a>
+                    <a class="nav-link" href="privacy-policy.html">隐私政策</a>
+                    <a class="nav-link" href="user-agreement.html">用户协议</a>
+                    <a class="nav-link is-active" href="support.html" aria-current="page">用户支持</a>
+                </nav>
+            </div>
+            <div class="topbar-actions">
+                <div class="language-switcher" aria-label="语言切换">
+                    <a class="button-link" href="../support.html" data-language-choice="en">EN</a>
+                    <a class="button-link is-active" href="support.html" data-language-choice="zh-CN" aria-current="page">简体中文</a>
+                </div>
+                <a class="button-link" href="index.html">返回首页</a>
+            </div>
+        </div>
+
+        <section class="hero">
+            <span class="hero-kicker">User Support</span>
+            <h1>用户支持</h1>
+            <p>如果你遇到提醒没有出现、截图导入不准确、账单信息显示异常，或者想提交功能建议，可以先看这页，再决定是否联系开发者。</p>
+
+            <div class="meta-grid">
+                <div class="meta-item">
+                    <strong>文档更新</strong>
+                    <span>2026-04-15</span>
+                </div>
+                <div class="meta-item">
+                    <strong>适用产品</strong>
+                    <span>Dueflow iOS App</span>
+                </div>
+                <div class="meta-item">
+                    <strong>支持邮箱</strong>
+                    <span>lurencha_developer@163.com</span>
+                </div>
+            </div>
+        </section>
+
+        <section class="document-panel">
+            <div class="document-copy">
+                <section class="notice info">
+                    <strong>联系前建议准备这些信息</strong>
+                    <p>建议在反馈中说明 App 版本、iOS 版本、设备型号、出现问题的页面、你的预期结果，以及是否可以稳定复现。能附带截图时，定位通常会更快。</p>
+                </section>
+
+                <h2>一、提醒没有出现怎么办</h2>
+                <ul>
+                    <li>确认设置页中的通知权限状态是否已经授权。</li>
+                    <li>确认账单的下次扣费日期和提醒规则是否设置正确。</li>
+                    <li>确认系统没有对 Dueflow 的通知做额外限制。</li>
+                    <li>如果你刚修改过账单日期，可以重新进入项目页确认保存是否成功。</li>
+                </ul>
+
+                <h2>二、截图导入结果不准确怎么办</h2>
+                <ul>
+                    <li>尽量选择信息清晰、无遮挡、金额和日期完整可见的截图。</li>
+                    <li>导入后请重点核对识别出的名称、金额和下次扣费日期。</li>
+                    <li>如果截图里同时出现多个扣费项目，识别结果可能偏向更明显的金额或标题区域。</li>
+                    <li>如果某张截图反复识别错误，建议直接发邮件附图反馈，我们可以据此优化规则。</li>
+                </ul>
+
+                <h2>三、账单数据为什么看起来不对</h2>
+                <ul>
+                    <li>月度总额会把年度项目按 12 个月折算。</li>
+                    <li>年度预估基于当前账单数据换算得出，不代表外部账单平台的最终结算金额。</li>
+                    <li>如果你修改了账单但总览没有立即变化，建议返回列表确认保存后的字段值。</li>
+                </ul>
+
+                <h2>四、如果我想提交建议或问题</h2>
+                <p>欢迎通过邮件反馈。为了提高排查效率，建议在邮件里至少写清楚：</p>
+                <ul>
+                    <li>你做了什么操作。</li>
+                    <li>你看到的结果是什么。</li>
+                    <li>你原本期望发生什么。</li>
+                    <li>问题大概发生在什么时候。</li>
+                </ul>
+
+                <div class="footer-card">
+                    <h3>开发者联系邮箱</h3>
+                    <p>如果需要进一步排查，请把问题描述、截图和复现步骤一起发送到下面的邮箱。</p>
+                    <a class="button-link" href="mailto:lurencha_developer@163.com">lurencha_developer@163.com</a>
+                </div>
+            </div>
+
+            <section class="link-cluster">
+                <strong>相关文档</strong>
+                <p>如果你的问题还涉及隐私说明或产品使用规则，可以继续查看这些页面。</p>
+                <div class="link-row">
+                    <a class="button-link" href="privacy-policy.html">隐私政策</a>
+                    <a class="button-link" href="user-agreement.html">用户协议</a>
+                    <a class="button-link" href="index.html">返回首页</a>
+                </div>
+            </section>
+        </section>
+
+        <div class="page-footer">© 2026 Dueflow · 用户支持</div>
+    </main>
+    <script type="module" src="../language.mjs"></script>
+</body>
+</html>

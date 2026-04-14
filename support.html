@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dueflow | Support</title>
+    <meta name="description" content="Dueflow support page with guidance for reminders, screenshot import, bill tracking questions, and support contact.">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <main class="site-shell">
+        <div class="topbar">
+            <div class="topbar-group">
+                <a class="brand-mark" href="index.html"><span class="brand-dot"></span><span>Dueflow Docs</span></a>
+                <nav class="page-nav" aria-label="Page navigation">
+                    <a class="nav-link" href="index.html">Home</a>
+                    <a class="nav-link" href="privacy-policy.html">Privacy Policy</a>
+                    <a class="nav-link" href="user-agreement.html">Terms of Use</a>
+                    <a class="nav-link is-active" href="support.html" aria-current="page">Support</a>
+                </nav>
+            </div>
+            <div class="topbar-actions">
+                <div class="language-switcher" aria-label="Language switcher">
+                    <a class="button-link is-active" href="support.html" data-language-choice="en" aria-current="page">EN</a>
+                    <a class="button-link" href="zh-CN/support.html" data-language-choice="zh-CN">简体中文</a>
+                </div>
+                <a class="button-link" href="index.html">Back to Home</a>
+            </div>
+        </div>
+
+        <section class="hero">
+            <span class="hero-kicker">Support</span>
+            <h1>Support</h1>
+            <p>If reminders are not showing up, screenshot import looks inaccurate, or a bill entry does not look right, start here before contacting the developer.</p>
+
+            <div class="meta-grid">
+                <div class="meta-item">
+                    <strong>Last updated</strong>
+                    <span>April 14, 2026</span>
+                </div>
+                <div class="meta-item">
+                    <strong>Product</strong>
+                    <span>Dueflow for iOS</span>
+                </div>
+                <div class="meta-item">
+                    <strong>Support email</strong>
+                    <span>lurencha_developer@163.com</span>
+                </div>
+            </div>
+        </section>
+
+        <section class="document-panel">
+            <div class="document-copy">
+                <section class="notice info">
+                    <strong>Before you contact support</strong>
+                    <p>Please try to include your app version, iOS version, device model, the screen where the issue happened, what you expected to happen, and whether the issue can be reproduced. Screenshots are often helpful.</p>
+                </section>
+
+                <h2>1. Reminder notifications are not appearing</h2>
+                <ul>
+                    <li>Check whether notification permission is enabled in the Settings page.</li>
+                    <li>Confirm that the bill's next billing date and reminder rule are correct.</li>
+                    <li>Check whether your device is applying notification restrictions to Dueflow.</li>
+                    <li>If you recently edited a bill, reopen it and make sure your changes were saved.</li>
+                </ul>
+
+                <h2>2. Screenshot import is inaccurate</h2>
+                <ul>
+                    <li>Use screenshots with clear text, visible amounts, and readable billing dates.</li>
+                    <li>After importing, review the detected name, amount, and next billing date carefully.</li>
+                    <li>If a screenshot contains multiple bill-like entries, the app may prioritize the most visually prominent one.</li>
+                    <li>If the same screenshot fails repeatedly, send it to support so the parsing logic can be reviewed.</li>
+                </ul>
+
+                <h2>3. Billing totals or dates look incorrect</h2>
+                <ul>
+                    <li>Monthly totals include yearly bills converted into an approximate monthly value.</li>
+                    <li>The yearly estimate is calculated from the bill data currently saved in the app.</li>
+                    <li>If a value did not update immediately, check the item detail page and confirm the saved field values.</li>
+                </ul>
+
+                <h2>4. Sending feedback or bug reports</h2>
+                <p>When you contact support, it is helpful to include the following:</p>
+                <ul>
+                    <li>What you did.</li>
+                    <li>What happened.</li>
+                    <li>What you expected instead.</li>
+                    <li>Roughly when the issue occurred.</li>
+                </ul>
+
+                <div class="footer-card">
+                    <h3>Developer contact</h3>
+                    <p>If you need further help, please send your issue description, screenshots, and reproduction steps to the email below.</p>
+                    <a class="button-link" href="mailto:lurencha_developer@163.com">lurencha_developer@163.com</a>
+                </div>
+            </div>
+
+            <section class="link-cluster">
+                <strong>Related pages</strong>
+                <p>If your question also involves privacy or product rules, you may want to review these pages.</p>
+                <div class="link-row">
+                    <a class="button-link" href="privacy-policy.html">Privacy Policy</a>
+                    <a class="button-link" href="user-agreement.html">Terms of Use</a>
+                    <a class="button-link" href="index.html">Back to Home</a>
+                </div>
+            </section>
+        </section>
+
+        <div class="page-footer">© 2026 Dueflow · Support</div>
+    </main>
+    <script type="module" src="language.mjs"></script>
+</body>
+</html>
